@@ -1,0 +1,46 @@
+.rp {
+  --rp-gap: #ffffff;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-top: 6px;
+}
+.adm-dark .rp,
+.dark-theme .rp { --rp-gap: #1b1e27; }
+
+.rp-pie {
+  width: 220px;
+  max-width: 100%;
+  height: auto;
+  flex-shrink: 0;
+}
+.rp-pie path,
+.rp-pie circle { stroke: var(--rp-gap); stroke-width: 2; }
+
+.rp-legend {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  flex: 1;
+  min-width: 230px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.rp-legend li { display: flex; align-items: center; gap: 10px; }
+.rp-dot { width: 14px; height: 14px; border-radius: 50%; flex-shrink: 0; }
+.rp-name { flex: 1; min-width: 0; display: flex; flex-direction: column; }
+.rp-name small { opacity: 0.7; }
+.rp-tag {
+  margin-left: 8px;
+  font-size: 12px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #dcfce7;
+  color: #166534;
+  white-space: nowrap;
+}
+.adm-dark .rp-tag,
+.dark-theme .rp-tag { background: #14391f; color: #86efac; }
+.rp-count { font-variant-numeric: tabular-nums; font-weight: 600; white-space: nowrap; }
